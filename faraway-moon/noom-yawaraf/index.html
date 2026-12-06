@@ -204,7 +204,7 @@ document.addEventListener("DOMContentLoaded", function() {
   const taglines = [
 	  "gaming", //hello world (world, if you're cool you don't need to look at these explanations/hints)
 	  "wowwee go play gamse", //Thank you for the contribution to my vocabulary, Mr. Duchamp. //me
-	  "Also check out: Not-So-Distant Sun", //faraway moon //still considering that game
+	  "Also check out: Not-So-Distant Sun", //still considering that game //faraway moon
    	  "they should put bees on the moon", //atm10 //bee island
 	  "fly me to the [see above]", //frank sinatra //faraway moon
 	  "Popular vacation spot!", //get it cause the tower is wait that's a spoiler
@@ -216,20 +216,19 @@ document.addEventListener("DOMContentLoaded", function() {
 	  "salvage not included", //same for the oxygen //salvage planet
 	  "So many transportation-based games!", //road trip, space trip, wandering tinkerers, ice journey, routemaster
 	  "Live for the Show, d-wait WHAT?", //ie for the show
-	  "Talks of turbulent seas", //devil's lighthouse //whirlpull/alyx
+	  "Talks of turbulent seas", //devil's lighthouse //whirlpull
 	  //"10,003,008,528^42", //likelihood that every universe could have zumba //me
 	  //"The right route down a dusty lane" //inexplicable //me
 	  "I am super mega ultra busy everyday", //bitches gonna try to remove my ladder //me
-	  "I’m not a man, you see; I just recall", //attacked by a whale? //me
-	  "Summoned by a call, buried in us all", //wait a wHale? named Joey?? //me
-	  "Checking off a guest list...", //charlie has his own inferno?? //me
+	  "Summoned by a call, buried in us all", //by a wHale? //me
+	  "Checking off a guest list...", //charlie has his own inferno?? //could be faraway moon and/or the iron crown
 	  //"Abandon maybe just like a tiny bit of hope, all ye who enter" //he DOES oh wow //me
 	  "Some answer when adventure calls...", //can you imagine that? //me/all these mfs are on an adventure
+	  "Something big, something small...", //proof of living at all //CAV/iron crown
 	  "\"My life's work, in summary.\"", //ooh we're doing these references now? //iron crown
 	  "Burning brightly for all the world to see!", //WE ARE THE FLAME, //dd2
 	  "We tread beyond the realms of reason...", //A SHAMBLING HORROR //dd2
-	  //"[The Performer] would like to offer you a song.]", //iron crown
-	  "Half a hundred little songs...", //with little themes and little hints //iron crown
+	  //"[The Performer would like to offer you a song.]", //iron crown
 	  "The audience watches...", //...but he dances only for himself. //iron crown
 	  //"Let's play my game of riddles", //that we chase ///iron crown
 	  "A war plan of terrible implication...", //ambition's draft //dd1
@@ -237,16 +236,32 @@ document.addEventListener("DOMContentLoaded", function() {
 	  "This is serious, I'm not delirious!", //please don't just laugh and clap right now! //MMMM/iron crown
 	  "A fantasy, to hold onto forever...", //here we go //iron crown dlc
 	  "Oh, the joys of the stage!", //It's always a great feeling when you feel like you performed your best. //iron crown
-	  "A castle every tide I'm around", //:) //MMMM/iron crown
-	  //"I could be a woman, I could be a man", //who's speaking? //well now we're just snooping, aren't we?
 	  "There's fire in my soul...", //and lightning in my veins! //TLD/iron crown
 	  "Live the dream in a time machine...", //I'll be happy forever //bee island
 	  "The sprawl and all the little things..." //I shoot to hit the grand restore //iron crown
   ];
+	
+  //about
+  if (document.body.classList.contains("page-id-1515"))
+  { taglines.push(
+	  "I’m not a man, you see; I just recall", //anyone can see what it means to me
+	  "A castle every tide I'm around", //:) //iron crown
+	  "Half a hundred little songs...", //with little themes and little hints //iron crown
+	  "I could be a woman, I could be a man", //who's this speaking for?
+	  "basically an open book", // so read into my soul
+	  "My blood, my sweat, my open doors", //you want something?
+	  "I've laid them all out on the floor", //there are no secrets anymore
+	  "from 6 to 15 to 9", //iron crown
+	  "Not for sale; for fun", //it's free, friend
+	  "I spend my hours doing alchemy" //I don't wanna leave with a work undone
+  );}
+	
   let chosen = taglines[Math.floor(Math.random() * taglines.length)];
   const el = document.querySelector('.site-description'); // adjust selector if different
+
+  //404
+  if (document.body.classList.contains("page-id-1482")) { chosen = "Lost at sea..."; }
 	
-  if (document.body.classList.contains("page-id-1482")) chosen = "Lost at sea...";
   if (el) el.textContent = chosen;
 });
 </script><!-- end Simple Custom CSS and JS -->
@@ -270,7 +285,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
 </head>
 
-<body class="wp-singular page-template-default page page-id-183 page-child parent-pageid-16 wp-embed-responsive wp-theme-kadence footer-on-bottom hide-focus-outline link-style-standard content-title-style-normal content-width-normal content-style-unboxed content-vertical-padding-show transparent-header mobile-transparent-header">
+<body class="wp-singular page-template-default page page-id-183 page-child parent-pageid-16 wp-embed-responsive wp-theme-kadence footer-on-bottom hide-focus-outline link-style-standard content-title-style-normal content-width-fullwidth content-style-unboxed content-vertical-padding-show transparent-header mobile-transparent-header">
 <div id="wrapper" class="site wp-site-blocks">
 			<a class="skip-link screen-reader-text scroll-ignore" href="#main">Skip to content</a>
 		<header id="masthead" class="site-header" role="banner" itemtype="https://schema.org/WPHeader" itemscope>
@@ -428,7 +443,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
 
 <div class="wp-block-kadence-column kadence-column183_e14c70-72 kb-section-dir-horizontal kb-section-md-dir-horizontal kb-section-sm-dir-horizontal"><div class="kt-inside-inner-col">
-<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="195" height="225" src="/wp-content/uploads/mirror-image-cover-alt.png" alt="" class="wp-image-1794"></figure>
+<figure class="wp-block-image size-full"><a href="/faraway-moon/"><img loading="lazy" decoding="async" width="195" height="225" src="/wp-content/uploads/mirror-image-cover-alt.png" alt="" class="wp-image-1794"></a></figure>
 </div></div>
 
 
